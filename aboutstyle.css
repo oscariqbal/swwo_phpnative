@@ -1,0 +1,378 @@
+:root {
+    font-size: 16px;
+    --first-color: #D8AE7E; /*hover navbar*/
+    --second-color: #FFFFFF; /*main*/
+    --third-color: #803D3B; /*text*/
+    --fourth-color: #F0ECE5; /*navbar*/
+    --fifth-color: #7D0A0A; /*button*/
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/*memberi efek curve pada sudut setiap gambar di page*/
+img{
+    border-radius: 10%;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 8%; 
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--second-color);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+    gap: 5%;
+}
+
+nav > a {
+    position: relative;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    text-decoration: none;
+    color: var(--third-color);
+    margin: 0 1%;
+    font-weight: bold;
+}
+
+nav > a:not(.logo-link) {
+    padding: 1%;
+}
+
+nav > a img {
+    width: 100%;
+    height: 100%;
+}
+
+nav > a:not(.logo-link)::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: var(--third-color);
+    transition: width 0.3s ease-in-out, left 0.3s ease-in-out;
+}
+
+nav > a:not(.logo-link):hover::after {
+    width: 100%; 
+    left: 0; 
+}
+
+.dropdown {
+    position: relative;
+    margin: 0% 0.65%;
+}
+
+.dropdown-content {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    position: absolute;
+    top: 150%; 
+    left: 0;
+    background-color: var(--second-color);
+    min-width: 100px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.3s ease-in-out;
+}
+
+.dropdown-content a {
+    padding: 10px 15px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 0.8125rem;
+    color: var(--third-color);
+    text-decoration: none;
+    display: block;
+    width: 100%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    margin: 2px 0px;
+    position: relative;
+}
+
+.dropdown-content > a::after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: var(--third-color); /* Warna garis */
+    transition: width 0.3s ease-in-out, left 0.3s ease-in-out;
+}
+
+.dropdown-content > a:hover::after {
+    width: 100%; 
+    left: 0; 
+}
+
+.dropdown-content a:hover {
+    background-color: rgba(255, 255, 255, 0.1); /* Adjust hover effect */
+}
+
+.dropdown:hover .dropdown-content {
+    max-height: 500px; /* Adjust as needed based on the content */
+}
+
+.dropbtn {
+    position: relative;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    text-decoration: none;
+    color: var(--third-color);
+    font-weight: bold;
+    padding: 10px 20px;
+}
+
+.dropbtn::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: var(--third-color); /* Warna garis */
+    transition: width 0.3s ease-in-out, left 0.3s ease-in-out;
+}
+
+.dropbtn:hover::after {
+    width: 100%; 
+    left: 0; 
+}
+
+/*mengatur bagian utama dalam page*/
+.container{
+    padding-top: 4%;
+    background-image: url(img/bg.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    cursor: default;
+}
+    /*mengatur bagian dalam main*/
+    .main{
+        font-family: "Plus Jakarta Sans", sans-serif;
+        color: var(--third-color);
+        background-color: var(--second-color);
+    }
+        /*mengatur bagian welcome*/
+        .copywrite1{
+            /*background-color: #7D0A0A;*/
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2% 0%;;
+            background-color: #efefef;
+        }
+            .cw1{
+                flex: 2;
+                margin-left: 10%;
+                text-align: justify;
+                margin-right: 2%;
+            }
+                .cw1 h3{
+                    font-size: 2.5rem;
+                    font-family: 'garamond';
+                    padding: 2% 0%;
+                }
+                .cw1 h4{
+                    font-family: 'garamond';
+                    font-size: 1.875rem;
+                    font-weight: 500;
+                }
+                .cw1 p{
+                    font-size: 1.25rem;
+                    color: black;
+                }
+            .imgcw1{
+                flex: 1;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin-right: 10%;
+            }
+                .imgcw1 img{
+                    width: 95%;
+                    height: auto;
+                }
+        /*mengatur bagian achievment*/
+        .achievement{
+            margin: 2% 10%;
+        }
+            .achvop{
+                text-align: center;
+            }
+                .achvop p{
+                    font-size: 1.5625rem;
+                }
+                .achvop h3{
+                    font-size: 2.5rem;
+                    font-family: 'garamond';
+                    margin: 2%;
+                }
+            .achv{
+                display: flex;
+            }
+                .achvimg{
+                    flex: 1;
+                    display: flex;
+                    justify-content: center;
+                }
+                    .achvimg img{
+                        width: 75%;
+                        height: auto;
+                    }
+                .achvlist{
+                    flex: 1;
+                    display: flex;
+                    flex-direction: row;
+                }
+                    .achvlistimg{
+                        flex: 1;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-around;
+                        align-items: center;
+                    }
+                    .achvlisttxt{
+                        flex: 10;
+                        display: flex;
+                        flex-direction: column; 
+                        justify-content: space-around;
+                        font-size: 1.125rem;
+                    }
+        /*mengatur tampilan dan letak gambar pada teams*/
+        .teams{
+            text-align: center;
+            padding: 0% 0% 2%;
+        }
+            .teams h3{
+                font-size: 2.5rem;
+                font-family: 'garamond';
+                cursor: default;
+            }
+            .teamsimg{
+                margin: 2% 0% 0%;
+            }
+                .teamsimg img{
+                    width: 10%;
+                    height: auto;
+                    margin: 0% 2.75%;
+                }
+            .teamsname{
+                display: flex;
+                flex-direction: row;
+                justify-content: space-around;
+                padding: 1%;
+                margin: 0% 10%;
+            }
+                .teamsname a{
+                    text-decoration: none;
+                }
+                .teamsname h4{
+                    font-family: 'garamond';
+                    font-weight: 800;
+                    font-size: 1.25rem;
+                }
+    .transparan{
+        padding: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+        .texttransparan{
+            padding: 50px 400px;
+            color: var(--fourth-color);
+            text-align: center;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            cursor: default;
+        }
+        .buttontransparan{
+            padding: 20px 0px;
+            background-color: var(--fifth-color);
+            border-radius: 30px;
+        }
+            .buttontransparan a{
+                text-decoration: none;
+                padding: 20px;
+                border-radius: 30px;
+                font-family: "Plus Jakarta Sans", sans-serif;
+                color: var(--fourth-color);
+                font-weight: bold;
+                text-align: center;
+            }
+            .buttontransparan:hover{
+                opacity: 0.7;
+                transition: opacity 0.4s ease;
+            }
+.footnav{
+    width: 100%;
+    height: 8%;
+    margin: 1% 0% 2%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--second-color);
+    gap: 5%;
+} 
+    .footnav a{
+        position: relative;
+        font-family: "Plus Jakarta Sans", sans-serif;
+        text-decoration: none;
+        color: var(--third-color);
+        margin: 0% 1%;
+        font-weight: bold;
+        border-radius: 5px;
+        color: var(--third-color);
+    }
+        .footnav a img{
+            width: 100%;
+            height: 100%;
+         }
+            .footnav a:not(.logo-link2){
+                padding: 1%;
+            }
+            .footnav a:not(.logo-link2):after{
+                content: '';
+                position: absolute;
+                bottom: 0;
+                left: 50%; 
+                width: 0;
+                height: 2px; 
+                background-color: var(--third-color);
+                transition: width 0.3s ease-in-out, left 0.3s ease-in-out; 
+            }
+            .footnav a:not(.logo-link2):hover::after{
+                width: 100%; 
+                left: 0; 
+            }
+.socmed{
+    text-align: center;
+}
+    .socmed a{
+        margin: 10px;
+    }
+footer{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    color: var(--third-color);
+    background-color: var(--second-color);
+    padding-left: 80px;
+    padding-top: 20px;
+    padding-right: 80px;
+    padding-bottom: 20px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 13px;
+    cursor: default;
+}

@@ -1,0 +1,249 @@
+:root {
+    --first-color: #D8AE7E; /*hover navbar*/
+    --second-color: #FFFFFF; /*main*/
+    --third-color: #803D3B; /*text*/
+    --fourth-color: #F0ECE5; /*navbar*/
+    --fifth-color: #7D0A0A; /*button*/
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.webdev {
+    border-top: 2px solid var(--first-color);
+}
+
+nav{
+    position: fixed;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    background-color: var(--fourth-color);
+    height: 40px;
+    padding-top: 10px;
+    padding-right: 50px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+nav a{
+    position: relative;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    text-decoration: none;
+    color: var(--third-color);
+    padding: 10px 20px 10px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+/*
+nav a:hover {
+    background-color: var(--first-color);
+}
+*/
+nav a::after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%; /* Mulai dari tengah */
+    width: 0;
+    height: 2px; /* Atur ketebalan garis */
+    background-color: var(--third-color); /* Warna garis */
+    transition: width 0.3s ease-in-out, left 0.3s ease-in-out; /* Animasi lebar dan posisi */
+}
+
+nav a:hover::after{
+    /*background-color: var(--first-color);*/
+    /*box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);*/
+    width: 100%; /* Munculkan dari tengah ke pinggir */
+    left: 0; /* Mulai dari kiri */
+}
+
+.container{
+    padding-top: 50px;
+    background-image: url(img/Slide/slide4.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+/*
+.sidebar{
+    flex: 1;
+    color: var(--main-color);
+    background-color: var(--fourth-color);
+    padding: 20px;
+
+}
+*/
+
+.main{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    color: var(--third-color);
+    background-color: var(--second-color);
+    padding: 20px;
+}
+
+.transparan{
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.texttransparan{
+    padding: 50px 400px;
+    color: var(--fourth-color);
+    text-align: center;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.buttontransparan{
+    padding: 20px 0px;
+    background-color: var(--fifth-color);
+    border-radius: 30px;
+}
+
+.buttontransparan a{
+    text-decoration: none;
+    padding: 20px;
+    border-radius: 30px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    color: var(--fourth-color);
+    font-weight: bold;
+    text-align: center;
+}
+
+.buttontransparan:hover{
+    /*background-color: var(--fourth-color);*/
+    opacity: 0.7;
+    transition: opacity 0.4s ease;
+}
+
+.footnav{
+    color: var(--third-color);
+    background-color: var(--second-color);
+    padding-left: 80px;
+    padding-top: 30px;
+    padding-right: 80px;
+    padding-bottom: 30px;
+    text-align: center;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+}
+
+.footnav a{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    text-decoration: none;
+    color: var(--third-color);
+    padding: 10px 15px 10px;
+    font-weight: bold;
+    border-radius: 5px;
+    position: relative;
+    text-decoration: none;
+}
+
+.footnav a::after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%; /* Mulai dari tengah */
+    width: 0;
+    height: 2px; /* Atur ketebalan garis */
+    background-color: var(--third-color); /* Warna garis */
+    transition: width 0.3s ease-in-out, left 0.3s ease-in-out; /* Animasi lebar dan posisi */
+}
+
+.footnav a:hover::after{
+    /*background-color: var(--first-color);*/
+    /*box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);*/
+    width: 100%; /* Munculkan dari tengah ke pinggir */
+    left: 0; /* Mulai dari kiri */
+}
+
+.socmed{
+    text-align: center;
+}
+
+.socmed a{
+    margin: 10px;
+}
+
+footer{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    color: var(--third-color);
+    background-color: var(--second-color);
+    padding-left: 80px;
+    padding-top: 20px;
+    padding-right: 80px;
+    padding-bottom: 20px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 13px;
+}
+
+/* TITIPAN NAV
+nav{
+    position: fixed;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color: var(--second-color);
+    height: 50px;
+    padding-top: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+    nav a{
+        position: relative;
+        font-family: "Plus Jakarta Sans", sans-serif;
+        text-decoration: none;
+        color: var(--third-color);
+        padding: 0px 0px;
+        margin: 0px 20px;
+        font-weight: bold;
+        border-radius: 5px;
+    }
+
+    nav a:not(.logo-link){
+        padding: 15px;
+        margin: 0px 40px;
+    }
+
+    nav a img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        pointer-events: none;
+    }
+
+    .logo-link img{
+        pointer-events: auto;
+    }
+
+    nav a:not(.logo-link):after{
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 50%; 
+        width: 0;
+        height: 2px; 
+        background-color: var(--third-color); 
+        transition: width 0.3s ease-in-out, left 0.3s ease-in-out; 
+    }
+
+    nav a:not(.logo-link):hover::after{
+        width: 100%; 
+        left: 0; 
+    } */
+
+    

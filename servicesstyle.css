@@ -1,0 +1,450 @@
+:root {
+    font-size: 16px;
+    --first-color: #D8AE7E; /*hover navbar*/
+    --second-color: #FFFFFF; /*main*/
+    --third-color: #803D3B; /*text*/
+    --fourth-color: #F0ECE5; /*navbar*/
+    --fifth-color: #7D0A0A; /*button*/
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 8%; 
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--second-color);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+    gap: 5%;
+}
+
+nav > a {
+    position: relative;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    text-decoration: none;
+    color: var(--third-color);
+    margin: 0 1%;
+    font-weight: bold;
+}
+
+nav > a:not(.logo-link) {
+    padding: 1%;
+}
+
+nav > a img {
+    width: 100%;
+    height: 100%;
+}
+
+nav > a:not(.logo-link)::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: var(--third-color);
+    transition: width 0.3s ease-in-out, left 0.3s ease-in-out;
+}
+
+nav > a:not(.logo-link):hover::after {
+    width: 100%; 
+    left: 0; 
+}
+
+.dropdown {
+    position: relative;
+    margin: 0% 0.65%;
+}
+
+.dropdown-content {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    position: absolute;
+    top: 150%; 
+    left: 0;
+    background-color: var(--second-color);
+    min-width: 100px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.3s ease-in-out;
+}
+
+.dropdown-content a {
+    padding: 10px 15px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 0.8125rem;
+    color: var(--third-color);
+    text-decoration: none;
+    display: block;
+    width: 100%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    margin: 2px 0px;
+    position: relative;
+}
+
+.dropdown-content > a::after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: var(--third-color); /* Warna garis */
+    transition: width 0.3s ease-in-out, left 0.3s ease-in-out;
+}
+
+.dropdown-content > a:hover::after {
+    width: 100%; 
+    left: 0; 
+}
+
+.dropdown-content a:hover {
+    background-color: rgba(255, 255, 255, 0.1); /* Adjust hover effect */
+}
+
+.dropdown:hover .dropdown-content {
+    max-height: 500px; /* Adjust as needed based on the content */
+}
+
+.dropbtn {
+    position: relative;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    text-decoration: none;
+    color: var(--third-color);
+    font-weight: bold;
+    padding: 10px 20px;
+}
+
+.dropbtn::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: var(--third-color); /* Warna garis */
+    transition: width 0.3s ease-in-out, left 0.3s ease-in-out;
+}
+
+.dropbtn:hover::after {
+    width: 100%; 
+    left: 0; 
+}
+
+/*mengatur bagian utama*/
+.container{
+    padding-top: 50px;
+    background-image: url(img/bg.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+/*mengatur bagian main dalam page*/
+.main{
+    font-family: "Plus Jakarta Sans", sans-serif, 'Garramond';
+    color: var(--third-color);
+    background-color: var(--second-color);
+    align-items: center;
+}
+
+/*mengatur bagian textwoatas*/
+.textwoatas{
+    color: var(--second-color);
+    text-align: center;
+    font-size: 40px;
+    font-family: Garramond;
+    padding: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background: 
+    linear-gradient(
+    rgba(0, 0, 0, 0.7),
+    rgba(0, 0, 0, 0.7)
+  ),
+  url(img/Service/atas.jpg);
+  background-size: cover;
+  cursor: default;
+}
+
+/*mengatur bagian mainpt1*/
+.mainpt1{
+    background-color: #efefef;
+    display: flex;
+    justify-content: center;
+    gap: 1em;
+    width: auto;
+    height: auto;
+    padding: 50px;
+    align-items: center;
+    cursor: default;
+}
+/*mengatur tata letak dan style textwo*/
+.textwo{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: black;
+    text-align: left;
+    font-size: 35px;
+    font-family: Garramond;
+}
+
+/*mengatur tata letak gambar*/
+.divgambar{
+    align-items: end;
+}
+.divtext{
+    text-align: left;
+    align-items: start;
+    padding: 10px;
+}
+h2{
+    text-align: center;
+    font-size: 40px;
+    font-family: Garamond;
+    margin: 5% 0% 0% 0%;
+}
+.mainpt2 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    padding: 20px;
+    margin: 2% 10% 5%;
+}
+
+.card {
+    background-color: transparent;
+    width: 100%;
+    perspective: 1000px;
+    height: 300px; /* Menentukan tinggi card */
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.card:hover .card-inner {
+    transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-front {
+    background-color: #efefef;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+}
+
+.card-back {
+    background-color: #efefef;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+    transform: rotateY(180deg);
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 16px;
+    /*background-image: url(img/Service/logo2.png);*/
+    background-color: var(--fifth-color);
+    border-radius: 8px;
+}
+
+.card-back a{
+    text-decoration: none;
+}
+
+.card h3 {
+    margin-bottom: 8px;
+    font-size: 18px;
+    color: #efffef;
+}
+
+.card p {
+    font-size: 14px;
+    color: #efffef;
+}
+
+
+  /*mengatur tata letak dan style bagian texttittle*/
+.texttitle{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: black;
+    text-align: center;
+    font-size: 35px;
+    font-family: 'EB Garramond', Garramond;
+}
+
+.mainpt2 p{
+    text-align: center;
+    color: #FFFFFF;
+}
+
+/*mengatur tata letak dan style bagian terms and services*/
+.tnc{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    padding-left: 50px;
+    padding-bottom: 100px;
+    text-align: center;
+    cursor: default;
+    background-color: #D8AE7E;
+}
+
+.titletnc{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: black;
+    text-align: center;
+    font-size: 35px;
+    font-family: 'EB Garramond', Garramond;
+}
+
+.subtnc{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: black;
+    text-align: center;
+    font-size: 25px;
+    font-family: 'EB Garramond', Garramond;
+}
+
+.isitnc{
+    font-size: 15px;
+    padding-bottom: 20px;
+}
+
+.transparan{
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+    .texttransparan{
+        padding: 50px 400px;
+        color: var(--fourth-color);
+        text-align: center;
+        font-size: 30px;
+        font-family: 'Times New Roman', Times, serif;
+        cursor: default;
+    }
+    .buttontransparan{
+        padding: 20px 0px;
+        background-color: var(--fifth-color);
+        border-radius: 30px;
+    }
+        .buttontransparan a{
+            text-decoration: none;
+            padding: 20px;
+            border-radius: 30px;
+            font-family: "Plus Jakarta Sans", sans-serif;
+            color: var(--fourth-color);
+            font-weight: bold;
+            text-align: center;
+        }
+    .buttontransparan:hover{
+        opacity: 0.7;
+        transition: opacity 0.4s ease;
+    }
+/*mengatur bagian footnav*/
+.footnav{
+width: 100%;
+height: 8%;
+margin: 1% 0% 2%;
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+background-color: var(--second-color);
+gap: 5%;
+}
+.footnav a{
+    position: relative;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    text-decoration: none;
+    color: var(--third-color);
+    margin: 0% 1%;
+    font-weight: bold;
+    border-radius: 5px;
+    color: var(--third-color);
+}
+    .footnav a img{
+        width: 100%;
+        height: 100%;
+    }
+        .footnav a:not(.logo-link2){
+            padding: 1%;
+        }
+        .footnav a:not(.logo-link2):after{
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%; 
+            width: 0;
+            height: 2px; 
+            background-color: var(--third-color);
+            transition: width 0.3s ease-in-out, left 0.3s ease-in-out; 
+        }
+        .footnav a:not(.logo-link2):hover::after{
+            width: 100%; 
+            left: 0; 
+        }
+.socmed{
+text-align: center;
+}
+.socmed a{
+    margin: 10px;
+}
+/*mengatur bagian footer*/
+footer{
+font-family: "Plus Jakarta Sans", sans-serif;
+color: var(--third-color);
+background-color: var(--second-color);
+padding-left: 80px;
+padding-top: 20px;
+padding-right: 80px;
+padding-bottom: 20px;
+text-align: center;
+font-weight: 500;
+font-size: 13px;
+cursor: default;
+
+}

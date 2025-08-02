@@ -1,0 +1,354 @@
+:root {
+    --first-color: #D8AE7E; /*hover navbar*/
+    --second-color: #FFFFFF; /*main*/
+    --third-color: #803D3B; /*text*/
+    --fourth-color: #F0ECE5; /*navbar*/
+    --fifth-color: #7D0A0A; /*button*/
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 8%; 
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--second-color);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+    gap: 5%;
+}
+
+nav > a {
+    position: relative;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    text-decoration: none;
+    color: var(--third-color);
+    margin: 0 1%;
+    font-weight: bold;
+}
+
+nav > a:not(.logo-link) {
+    padding: 1%;
+}
+
+nav > a img {
+    width: 100%;
+    height: 100%;
+}
+
+nav > a:not(.logo-link)::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: var(--third-color);
+    transition: width 0.3s ease-in-out, left 0.3s ease-in-out;
+}
+
+nav > a:not(.logo-link):hover::after {
+    width: 100%; 
+    left: 0; 
+}
+
+.dropdown {
+    position: relative;
+    margin: 0% 0.65%;
+}
+
+.dropdown-content {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    position: absolute;
+    top: 150%; 
+    left: 0;
+    background-color: var(--second-color);
+    min-width: 100px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.3s ease-in-out;
+}
+
+.dropdown-content a {
+    padding: 10px 15px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 0.8125rem;
+    color: var(--third-color);
+    text-decoration: none;
+    display: block;
+    width: 100%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    margin: 2px 0px;
+    position: relative;
+}
+
+.dropdown-content > a::after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: var(--third-color); /* Warna garis */
+    transition: width 0.3s ease-in-out, left 0.3s ease-in-out;
+}
+
+.dropdown-content > a:hover::after {
+    width: 100%; 
+    left: 0; 
+}
+
+.dropdown-content a:hover {
+    background-color: rgba(255, 255, 255, 0.1); /* Adjust hover effect */
+}
+
+.dropdown:hover .dropdown-content {
+    max-height: 500px; /* Adjust as needed based on the content */
+}
+
+.dropbtn {
+    position: relative;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    text-decoration: none;
+    color: var(--third-color);
+    font-weight: bold;
+    padding: 10px 20px;
+}
+
+.dropbtn::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: var(--third-color); /* Warna garis */
+    transition: width 0.3s ease-in-out, left 0.3s ease-in-out;
+}
+
+.dropbtn:hover::after {
+    width: 100%; 
+    left: 0; 
+}
+
+/*mengatur ukuran dan letak gambar pada header*/
+.wahyu-maeng img{
+    width: 100%;
+    padding-top: 4%;
+}
+.header-contact{
+    padding-top: 50px;
+    padding-left: 200px;
+    font-family: 'garamond';
+}
+
+/*mengatur konten utama*/
+.container {
+    display: flex;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+/*mengatur letak form*/
+.form-container {
+    width: 70%;
+    padding: 20px;
+    padding-left: 200px;
+
+}
+
+/*mengatur ukuran dan letak info*/
+.info-container {
+    width: 30%;
+    padding: 20px;
+    padding-right: 200px;
+}
+
+/*mengatur bagian dalam info*/
+.address, .contact-info {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ccc; 
+    padding-bottom: 20px;
+    cursor: default;
+}
+.socmed-contact{
+    width: 100%;
+    display: flex;
+}
+
+.ig{
+    flex: 1;
+}
+.tt{
+    flex: 1; 
+}
+/*mengatur bagian logo pada socmed-contact*/
+.instatulis{
+    flex: 1;
+    margin-right: 200px;
+    cursor: default;
+}
+.tiktoktulis{
+    flex: 1;
+    margin-right: 200px;
+    cursor: default;
+}
+.address h2, .contact-info h2 {
+    margin-top: 0;
+}
+
+/*mengatur tampilan form*/
+.form-container label {
+    display: block;
+    margin-top: 10px;
+}
+
+/*mengatur inputan form*/
+.form-container input[type="text"],
+.form-container input[type="date"],
+.form-container select,
+.form-container textarea {
+    width: calc(100% - 20px);
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/*mengatur button submit pada form*/
+.form-container input[type="submit"] {
+    background-color: #7D0A0A;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.form-container input[type="submit"]:hover {
+    background-color:#7D0A0A;
+    opacity: 0.7;
+    transition: opacity 0.4s ease;
+}
+/*mengatur margin pada baris form*/
+.form-row {
+    margin-bottom: 10px;
+    overflow: hidden; 
+}
+
+/*mengatur kolom form*/
+.form-column {
+    float: left;
+    width: 50%;
+    box-sizing: border-box;
+    padding-right: 10px; 
+}
+
+.form-column:last-child {
+    padding-right: 0; 
+}
+
+/*mengatur ukuran dan letak maps*/
+.maps{
+    width: 74%;
+    margin: auto;
+}
+
+/*mengatur bagian socmed-contact*/
+.socmed-contact{
+    padding-top: 20px;
+    text-align: auto;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ccc; 
+    padding-bottom: 20px;
+}
+
+.socmed{
+    text-align: center;
+}
+
+.socmed a{
+    margin: 10px;
+}
+
+.footnav{
+    width: 100%;
+    height: 8%;
+    margin: 1% 0% 2%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--second-color);
+    gap: 5%;
+}
+
+.footnav a{
+    position: relative;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    text-decoration: none;
+    color: var(--third-color);
+    margin: 0% 1%;
+    font-weight: bold;
+    border-radius: 5px;
+    color: var(--third-color);
+}
+
+.footnav a:not(.logo-link2){
+    padding: 1%;
+}
+
+.footnav a img{
+    width: 100%;
+    height: 100%;
+}
+
+.footnav a:not(.logo-link2):after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%; 
+    width: 0;
+    height: 2px; 
+    background-color: var(--third-color);
+    transition: width 0.3s ease-in-out, left 0.3s ease-in-out; 
+}
+
+.footnav a:not(.logo-link2):hover::after{
+    width: 100%; 
+    left: 0; 
+}
+
+.socmed{
+    text-align: center;
+}
+
+.socmed a{
+    margin: 10px;
+}
+
+footer{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    color: var(--third-color);
+    background-color: var(--second-color);
+    padding-left: 80px;
+    padding-top: 20px;
+    padding-right: 80px;
+    padding-bottom: 20px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 13px;
+    cursor: default;
+}
